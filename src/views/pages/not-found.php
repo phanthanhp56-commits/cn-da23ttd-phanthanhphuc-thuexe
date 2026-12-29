@@ -1,0 +1,1 @@
+<div class="page-heading"><div><div class="eyebrow">AUTOFLEET</div><h1><?= h($navItems[$page] ?? 'Tổng quan') ?></h1><p>Trang này chỉ dành cho quản trị viên.</p></div><a class="button" href="index.php?page=dashboard">Về tổng quan</a></div>

@@ -1,0 +1,14 @@
+# Local configuration and credentials
+pass.txt
+*.env
+.env*
+
+# PHP/XAMPP runtime files
+*.log
+*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

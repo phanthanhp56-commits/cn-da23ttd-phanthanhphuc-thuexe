@@ -1,0 +1,242 @@
+{
+    "users": [
+        {
+            "id": "user-admin",
+            "name": "Quản trị viên",
+            "email": "admin@autofleet.vn",
+            "phone": "0900000000",
+            "password": "$2y$10$J/obohMEJWcAUNNUubf4o.VW4eB5iWlqGop2HGQ4MGROEljppClsm",
+            "role": "admin",
+            "created_at": "2026-10-28 04:06:16"
+        },
+        {
+            "id": "user-6ae16b9b7785b6.81005708",
+            "name": "Phan Thanh Phúc",
+            "email": "phuc@gmail.com",
+            "phone": "0702993182",
+            "password": "$2y$10$l9c5LS.331WLCge.H0nK1u9y/betsaokWPTZsfSBN51DT4cCuWGAS",
+            "role": "customer",
+            "created_at": "2026-10-28 04:27:23"
+        }
+    ],
+    "vehicles": [
+        {
+            "id": "xe-001",
+            "name": "VinFast VF 8 Plus",
+            "brand": "VinFast",
+            "type": "SUV điện",
+            "plate": "51K-123.45",
+            "seats": 5,
+            "price": 1800000,
+            "status": "available",
+            "description": "SUV điện hiện đại, phù hợp cho những chuyến đi dài.",
+            "image": "assets/uploads/vehicles/001.jpg"
+        },
+        {
+            "id": "xe-002",
+            "name": "Tesla Model 3",
+            "brand": "Tesla",
+            "type": "Sedan điện",
+            "plate": "51K-678.90",
+            "seats": 5,
+            "price": 2200000,
+            "status": "available",
+            "description": "Sedan điện thông minh với khả năng vận hành êm ái.",
+            "image": "assets/uploads/vehicles/002.jpg"
+        },
+        {
+            "id": "xe-003",
+            "name": "VinFast VF 5 Plus",
+            "brand": "VinFast",
+            "type": "SUV điện",
+            "plate": "51K-246.80",
+            "seats": 5,
+            "price": 950000,
+            "status": "available",
+            "description": "Nhỏ gọn, tiết kiệm và thuận tiện cho di chuyển trong phố.",
+            "image": "assets/uploads/vehicles/003.jpg"
+        },
+        {
+            "id": "xe-004",
+            "name": "Hyundai IONIQ 5",
+            "brand": "Hyundai",
+            "type": "Crossover điện",
+            "plate": "51K-135.79",
+            "seats": 5,
+            "price": 1950000,
+            "status": "maintenance",
+            "description": "Thiết kế tương lai, không gian rộng rãi và tiện nghi.",
+            "image": "assets/uploads/vehicles/004.jpg"
+        },
+        {
+            "id": "xe-005",
+            "name": "Toyota Vios",
+            "brand": "Toyota",
+            "type": "Sedan xăng",
+            "plate": "51K-357.91",
+            "seats": 5,
+            "price": 850000,
+            "status": "available",
+            "description": "Sedan tiết kiệm nhiên liệu, phù hợp đi phố và công tác.",
+            "image": "assets/uploads/vehicles/005.jpg"
+        },
+        {
+            "id": "xe-006",
+            "name": "Honda City RS",
+            "brand": "Honda",
+            "type": "Sedan xăng",
+            "plate": "51K-468.12",
+            "seats": 5,
+            "price": 950000,
+            "status": "available",
+            "description": "Sedan rộng rãi, vận hành linh hoạt cho gia đình.",
+            "image": "assets/uploads/vehicles/006.jpg"
+        },
+        {
+            "id": "xe-007",
+            "name": "Mazda CX-5",
+            "brand": "Mazda",
+            "type": "SUV xăng",
+            "plate": "51K-579.23",
+            "seats": 5,
+            "price": 1300000,
+            "status": "maintenance",
+            "description": "SUV tiện nghi, hiện đang được bảo dưỡng định kỳ.",
+            "image": "assets/uploads/vehicles/007.jpg"
+        },
+        {
+            "id": "xe-008",
+            "name": "Ford Ranger Wildtrak",
+            "brand": "Ford",
+            "type": "Bán tải xăng",
+            "plate": "51K-680.34",
+            "seats": 5,
+            "price": 1600000,
+            "status": "available",
+            "description": "Bán tải đa dụng, phù hợp cho hành trình đường dài.",
+            "image": "assets/uploads/vehicles/008.jpg"
+        },
+        {
+            "id": "xe-009",
+            "name": "Mitsubishi Xpander",
+            "brand": "Mitsubishi",
+            "type": "MPV xăng",
+            "plate": "51K-791.45",
+            "seats": 7,
+            "price": 1200000,
+            "status": "available",
+            "description": "MPV 7 chỗ rộng rãi cho các chuyến đi cùng gia đình.",
+            "image": "assets/uploads/vehicles/009.jpg"
+        },
+        {
+            "id": "xe-010",
+            "name": "Kia K5",
+            "brand": "Kia",
+            "type": "Sedan xăng",
+            "plate": "51K-802.56",
+            "seats": 5,
+            "price": 1400000,
+            "status": "maintenance",
+            "description": "Sedan hạng D hiện đang được kiểm tra và bảo dưỡng.",
+            "image": "assets/uploads/vehicles/010.jpg"
+        },
+        {
+            "id": "xe-011",
+            "name": "VinFast VF 6 Plus",
+            "brand": "VinFast",
+            "type": "SUV điện",
+            "plate": "51K-913.67",
+            "seats": 5,
+            "price": 1150000,
+            "status": "available",
+            "description": "SUV điện nhỏ gọn, phù hợp di chuyển hằng ngày.",
+            "image": "assets/uploads/vehicles/011.jpg"
+        },
+        {
+            "id": "xe-012",
+            "name": "VinFast VF 9 Plus",
+            "brand": "VinFast",
+            "type": "SUV điện",
+            "plate": "51K-024.78",
+            "seats": 7,
+            "price": 2500000,
+            "status": "maintenance",
+            "description": "SUV điện 7 chỗ rộng rãi, đang được bảo dưỡng.",
+            "image": "assets/uploads/vehicles/012.jpg"
+        },
+        {
+            "id": "xe-013",
+            "name": "Hyundai Kona Electric",
+            "brand": "Hyundai",
+            "type": "Crossover điện",
+            "plate": "51K-135.80",
+            "seats": 5,
+            "price": 1250000,
+            "status": "available",
+            "description": "Crossover điện gọn gàng, êm ái và tiết kiệm.",
+            "image": "assets/uploads/vehicles/013.jpg"
+        },
+        {
+            "id": "xe-014",
+            "name": "BYD Atto 3",
+            "brand": "BYD",
+            "type": "SUV điện",
+            "plate": "51K-246.91",
+            "seats": 5,
+            "price": 1450000,
+            "status": "available",
+            "description": "SUV điện hiện đại với khoang lái tiện nghi.",
+            "image": "assets/uploads/vehicles/014.jpg"
+        },
+        {
+            "id": "xe-015",
+            "name": "Tesla Model Y",
+            "brand": "Tesla",
+            "type": "SUV điện",
+            "plate": "51K-357.02",
+            "seats": 5,
+            "price": 2400000,
+            "status": "available",
+            "description": "SUV điện rộng rãi, thích hợp cho những chuyến đi xa.",
+            "image": "assets/uploads/vehicles/015.jpg"
+        },
+        {
+            "id": "xe-016",
+            "name": "Wuling Mini EV",
+            "brand": "Wuling",
+            "type": "Hatchback điện",
+            "plate": "51K-468.13",
+            "seats": 4,
+            "price": 550000,
+            "status": "available",
+            "description": "Xe điện đô thị nhỏ gọn, dễ dàng đỗ xe trong thành phố.",
+            "image": "assets/uploads/vehicles/016.jpg"
+        }
+    ],
+    "rentals": [
+        {
+            "id": "don-6ae16ed73c0fa7.55572198",
+            "user_id": "user-6ae16b9b7785b6.81005708",
+            "vehicle_id": "xe-001",
+            "start_date": "2026-10-28",
+            "end_date": "2026-10-29",
+            "days": 2,
+            "total": 3600000,
+            "status": "returned",
+            "created_at": "2026-10-28 04:41:11",
+            "completed_at": "2026-10-28 04:41:42"
+        },
+        {
+            "id": "don-6ae16f4d427d02.67058206",
+            "user_id": "user-6ae16b9b7785b6.81005708",
+            "vehicle_id": "xe-003",
+            "start_date": "2026-10-28",
+            "end_date": "2026-10-29",
+            "days": 2,
+            "total": 1900000,
+            "status": "confirmed",
+            "created_at": "2026-10-28 04:43:09",
+            "completed_at": null
+        }
+    ]
+}
